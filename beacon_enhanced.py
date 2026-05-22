@@ -14,7 +14,7 @@ Output format:
 
 Example:
   python beacon_enhanced.py --out beacon_temporal.csv --n 300000 --beacon-frac 0.02
-  python vae_cicids2017.py --csv beacon_temporal.csv --model all
+  python vae_cicids.py --csv beacon_temporal.csv --model all
 
 """
 
